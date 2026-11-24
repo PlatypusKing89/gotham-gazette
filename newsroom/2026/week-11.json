@@ -1,0 +1,166 @@
+{
+  "issue": {
+    "season": 2026,
+    "week": 11,
+    "upcoming_week": 12,
+    "date": "2026-11-24",
+    "mode": "published",
+    "theme": "11 Weeks In, 11 Things I’m Thankful For"
+  },
+  "games": [
+    {
+      "a": "Pat",
+      "b": "George",
+      "score_a": "182.30",
+      "score_b": "145.54",
+      "margin": "36.76"
+    },
+    {
+      "a": "Dave B",
+      "b": "Mike",
+      "score_a": "220.54",
+      "score_b": "142.90",
+      "margin": "77.64"
+    },
+    {
+      "a": "Dan",
+      "b": "Catyn",
+      "score_a": "194.68",
+      "score_b": "140.86",
+      "margin": "53.82"
+    },
+    {
+      "a": "Ben",
+      "b": "Bobby",
+      "score_a": "244.90",
+      "score_b": "200.63",
+      "margin": "44.27"
+    },
+    {
+      "a": "Alex",
+      "b": "Dave C",
+      "score_a": "191.49",
+      "score_b": "124.27",
+      "margin": "67.22"
+    },
+    {
+      "a": "Farrar",
+      "b": "Henny",
+      "score_a": "217.52",
+      "score_b": "150.69",
+      "margin": "66.83"
+    }
+  ],
+  "board": {
+    "type": "official Yahoo standings",
+    "order": [
+      "Pat",
+      "Farrar",
+      "Dan",
+      "George",
+      "Dave B",
+      "Ben",
+      "Mike",
+      "Bobby",
+      "Henny",
+      "Alex",
+      "Dave C",
+      "Catyn"
+    ]
+  },
+  "computed": {
+    "chaos": "5.6",
+    "mean_margin": "57.75666666666666666666666667",
+    "new_2000_club_members": [
+      "George",
+      "Dave B",
+      "Ben",
+      "Alex"
+    ],
+    "already_clinched": [
+      "Pat",
+      "Farrar",
+      "Dan"
+    ]
+  },
+  "chaos_components": {
+    "version": 1,
+    "outcome_impact": 2,
+    "positional_volatility": 9,
+    "scoring_concentration": 8,
+    "unpredictability": 7
+  },
+  "storylines": [
+    "Farrar seven straight wins, Pat six, Dan and Ben three, Dave B four.",
+    "Ben claimed Tyler Bass and got 51.00. Prescott and Bass combined for 115.95.",
+    "Alex ended a seven-game skid, joined the 2,000-Point Club, and held first waiver priority.",
+    "George and Dave C meet in Week 12 after the engagement feature."
+  ],
+  "callbacks": [
+    "Farrar five-win Week 9 front page",
+    "Catyn’s incomplete Week 7 lineup win",
+    "Ben’s 0.61-point Week 8 loss",
+    "Mike’s quarterback carousel and Bruno"
+  ],
+  "sources": [
+    "Pat-supplied Yahoo Week 11 final box scores, Nov. 24 standings, transaction and free-agent screenshots, and Week 12 matchups",
+    "Published Weeks 7, 9 and 10, NFL Week 12 schedule update, Yahoo Help early-game and waiver documentation"
+  ],
+  "assets": {
+    "hero": {
+      "path": "/week-11-thanksgiving.webp",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    "cartoon": {
+      "path": "/week-11-lineup-cartoon.webp",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    }
+  },
+  "publication": {
+    "status": "published and live verified",
+    "route": "/issues/2026/week-11",
+    "content_commit": "b1e535bb9fb9f1428e8f54e329e5963384dddd2b",
+    "deployment_id": "dpl_2ie3SGLMBLzf6nvtbsioH1aKCZrR",
+    "deployment_state": "READY",
+    "target": "production",
+    "branch": "main",
+    "canonical_alias": "www.gothamgazette.fans",
+    "build": "passed",
+    "responsive_visual_check": "desktop front page viewed in Chrome",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/issues/2026/week-11",
+        "status": 200
+      },
+      {
+        "path": "/archive",
+        "status": 200,
+        "new_archive_entries": 1
+      },
+      {
+        "path": "/issues/2026/week-10",
+        "status": 200
+      },
+      {
+        "path": "/week-11-thanksgiving.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "path": "/week-11-lineup-cartoon.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ]
+  }
+}
