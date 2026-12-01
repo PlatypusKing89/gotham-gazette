@@ -1,0 +1,55 @@
+{
+  "issue": {
+    "season": 2026,
+    "week": 12,
+    "date": "2026-12-01",
+    "upcoming_week": 13,
+    "title": "The Ball Hogs Owe Mariah Carey One",
+    "route": "/issues/2026/week-12"
+  },
+  "board": {
+    "type": "official Yahoo standings",
+    "order": [
+      "Pat",
+      "Farrar",
+      "Dan",
+      "Dave B",
+      "George",
+      "Ben",
+      "Mike",
+      "Henny",
+      "Bobby",
+      "Alex",
+      "Dave C",
+      "Catyn"
+    ]
+  },
+  "chaos": {
+    "index": 7.2,
+    "components": [
+      6,
+      8,
+      8,
+      8
+    ]
+  },
+  "new_2000_club_members": [
+    "Bobby",
+    "Mike",
+    "Henny",
+    "Dave C"
+  ],
+  "storylines": [
+    "Five playoff spots clinched. Ben leads Mike by 205.44 points at 6–6. Henny remains in contention at 5–7.",
+    "Mike ended Farrar’s seven-win streak. Henny beat Ben by 40.49 with 42.00 from the Jets."
+  ],
+  "charts": [
+    "Interactive standings through Week 12. Weeks 1–7 reconstructed or partially verified.",
+    "Week 12 schedule luck",
+    "Ben and Mike points gap"
+  ],
+  "assets": [
+    "/week-12-hero.webp",
+    "/week-12-cartoon.webp"
+  ]
+}
