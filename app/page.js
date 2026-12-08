@@ -1,23 +1,33 @@
-import { week12Css, week12Html } from './content/week12';
-import Week12Replay from './content/Week12Replay';
+import { week13Css, week13Html } from "./content/week13";
+
 export const metadata = {
-  "title": "Week 12 | Gotham Gazette: The Ball Hogs Owe Mariah Carey One",
-  "description": "One playoff seat remains. Replay all 12 weeks of standings, meet four new 2,000-Point Club members and follow every path into the regular-season finale.",
+  "title": "Week 13 | Gotham Gazette: It’s playoff week in Gotham.",
+  "description": "The first Chaos playoffs open with two brackets, a $300 championship purse and a $25 Chili’s gift card. Get the quarterfinal picks, waiver board and Week 13 Chaos Index.",
   "alternates": {
     "canonical": "https://www.gothamgazette.fans/"
   },
   "openGraph": {
-    "title": "The Ball Hogs Owe Mariah Carey One",
+    "title": "It’s playoff week in Gotham.",
+    "description": "The first Chaos playoffs open with two brackets, a $300 championship purse and a $25 Chili’s gift card. Get the quarterfinal picks, waiver board and Week 13 Chaos Index.",
     "url": "https://www.gothamgazette.fans/",
     "type": "article",
     "images": [
       {
-        "url": "https://www.gothamgazette.fans/week-12-hero.webp",
+        "url": "https://www.gothamgazette.fans/week-13-hero.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "Football players line up for the last playoff seat."
+        "alt": "Two padded stadium seats beside two folding chairs under a leaky umbrella. Fans share a Triple Dipper in the folding-chair section."
       }
     ]
   }
 };
-export default function Page(){return <><style dangerouslySetInnerHTML={{__html:week12Css}}/><a href="/playoffs" style={{display:"block",background:"#8a1f2d",color:"#fffaf1",fontFamily:"Arial,sans-serif",fontSize:"13px",fontWeight:"bold",padding:"14px 16px",textAlign:"center",letterSpacing:".05em"}}>NEW: THE CHAOS BOWL PLAYOFF LAB · PICK THE WINNERS, WRITE THE BRACKET →</a><div dangerouslySetInnerHTML={{__html:week12Html}}/><Week12Replay/></>;}
+
+export default function Page() {
+  return (
+    <>
+      <style dangerouslySetInnerHTML={{ __html: week13Css }} />
+      <a href="/playoffs" style={{display:"block",background:"#8a1f2d",color:"#fffaf1",fontFamily:"Arial,sans-serif",fontSize:"13px",fontWeight:"bold",padding:"14px 16px",textAlign:"center",letterSpacing:".05em"}}>NEW: THE CHAOS BOWL PLAYOFF LAB · PICK THE WINNERS, WRITE THE BRACKET →</a>
+      <div dangerouslySetInnerHTML={{ __html: week13Html }} />
+    </>
+  );
+}

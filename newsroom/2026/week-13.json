@@ -1,0 +1,68 @@
+{
+  "issue": {
+    "season": 2026,
+    "week": 13,
+    "date": "2026-12-08",
+    "upcoming_week": 14,
+    "title": "It’s playoff week in Gotham.",
+    "route": "/issues/2026/week-13"
+  },
+  "board": {
+    "type": "official Yahoo playoff seeds",
+    "order": [
+      "Pat",
+      "Farrar",
+      "Dan",
+      "George",
+      "Dave B",
+      "Mike",
+      "Ben",
+      "Henny",
+      "Bobby",
+      "Alex",
+      "Dave C",
+      "Catyn"
+    ]
+  },
+  "chaos": {
+    "index": 8.8,
+    "components": [
+      10,
+      9,
+      8,
+      7
+    ],
+    "version": 1
+  },
+  "predictions": {
+    "quarterfinals": [
+      "George over Dave B",
+      "Mike over Dan",
+      "Alex over Dave C",
+      "Bobby over Catyn"
+    ],
+    "conditional_finals": [
+      "Pat over Farrar",
+      "Henny over Alex"
+    ],
+    "third_place": "George over Mike",
+    "source": "/issues/2026/week-13#picks"
+  },
+  "storylines": [
+    "Farrar’s Seattle starters combined for 76.87. Mike took the sixth seed.",
+    "Dicker instead of Reichard flipped the closest game.",
+    "Championship payouts are $200, $75 and $25. Consolation champion earns a $25 Chili’s gift card."
+  ],
+  "assets": [
+    "/week-13-hero.webp",
+    "/week-13-seattle.webp",
+    "/week-13-championship-bracket.svg",
+    "/week-13-consolation-bracket.svg"
+  ],
+  "sources": [
+    "December 8 Yahoo screenshots",
+    "Commissioner-confirmed payouts",
+    "Published Week 12 Gazette",
+    "Seattle and NFL reporting in issue footer"
+  ]
+}
