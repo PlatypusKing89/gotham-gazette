@@ -224,9 +224,46 @@
       }
     ],
     "revision": {
-      "status": "prepared",
+      "status": "published and live verified",
       "date": "2026-12-15",
-      "summary": "Both updated playoff diagrams are placed after the front-page lead. The Week 15 standings section is removed from the issue; the historical board data is retained."
+      "summary": "Both updated playoff diagrams are placed after the front-page lead. The Week 15 standings section is removed from the issue; the historical board data is retained.",
+      "content_commit": "4f8ec7cdb61a65693229f2c11bd93d82778638bf",
+      "deployment_id": "dpl_2SEfzQJBgX64yH3mpLUocGMf7k2j",
+      "deployment_state": "READY",
+      "target": "production",
+      "branch": "main",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/issues/2026/week-14",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/archive",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/week-14-championship-bracket.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "scores_verified": true
+        },
+        {
+          "path": "/week-14-consolation-bracket.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "scores_verified": true
+        }
+      ],
+      "visual_check": "Both SVGs rendered locally and inspected. Live desktop Chrome at 1363 CSS pixels decoded both 1500×908 images; brackets first in section order and precede farewells. Mobile uses scrollable images and full-size links; no mobile browser check performed.",
+      "build": "passed locally and on Vercel",
+      "archive": "Week 13 preserved."
     }
   }
 }
