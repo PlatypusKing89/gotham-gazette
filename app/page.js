@@ -1,33 +1,30 @@
-import { week13Css, week13Html } from "./content/week13";
+import { week14Css, week14Html } from "./content/week14";
 
 export const metadata = {
-  "title": "Week 13 | Gotham Gazette: It’s playoff week in Gotham.",
-  "description": "The first Chaos playoffs open with two brackets, a $300 championship purse and a $25 Chili’s gift card. Get the quarterfinal picks, waiver board and Week 13 Chaos Index.",
+  "title": "Week 14 | Gotham Gazette: We gather here today to remember four fantasy football seasons.",
+  "description": "The Gotham Gazette’s Week 14 playoff edition: four affectionate season eulogies, quarterfinal results, the Chaos Index, waiver wire and six Week 15 previews.",
   "alternates": {
     "canonical": "https://www.gothamgazette.fans/"
   },
   "openGraph": {
-    "title": "It’s playoff week in Gotham.",
-    "description": "The first Chaos playoffs open with two brackets, a $300 championship purse and a $25 Chili’s gift card. Get the quarterfinal picks, waiver board and Week 13 Chaos Index.",
+    "title": "We gather here today to remember four fantasy football seasons.",
+    "description": "The Gotham Gazette’s Week 14 playoff edition: four affectionate season eulogies, quarterfinal results, the Chaos Index, waiver wire and six Week 15 previews.",
     "url": "https://www.gothamgazette.fans/",
     "type": "article",
     "images": [
       {
-        "url": "https://www.gothamgazette.fans/week-13-hero.webp",
+        "url": "https://www.gothamgazette.fans/week-14-farewells.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "Two padded stadium seats beside two folding chairs under a leaky umbrella. Fans share a Triple Dipper in the folding-chair section."
+        "alt": "Four fantasy football mascots at an affectionate season-ending retirement party."
       }
     ]
   }
 };
 
 export default function Page() {
-  return (
-    <>
-      <style dangerouslySetInnerHTML={{ __html: week13Css }} />
-      <a href="/playoffs" style={{display:"block",background:"#8a1f2d",color:"#fffaf1",fontFamily:"Arial,sans-serif",fontSize:"13px",fontWeight:"bold",padding:"14px 16px",textAlign:"center",letterSpacing:".05em"}}>NEW: THE CHAOS BOWL PLAYOFF LAB · PICK THE WINNERS, WRITE THE BRACKET →</a>
-      <div dangerouslySetInnerHTML={{ __html: week13Html }} />
-    </>
-  );
+  return (<>
+    <style dangerouslySetInnerHTML={{ __html: week14Css }} />
+    <div dangerouslySetInnerHTML={{ __html: week14Html }} />
+  </>);
 }
