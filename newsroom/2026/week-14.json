@@ -154,6 +154,22 @@
         1536,
         1024
       ]
+    },
+    {
+      "path": "/week-14-championship-bracket.svg",
+      "dimensions": [
+        1500,
+        908
+      ],
+      "source": "Week 13 bracket graphics updated through Week 14 results"
+    },
+    {
+      "path": "/week-14-consolation-bracket.svg",
+      "dimensions": [
+        1500,
+        908
+      ],
+      "source": "Week 13 bracket graphics updated through Week 14 results"
     }
   ],
   "sources": [
@@ -206,6 +222,11 @@
         ],
         "decoded_in_live_browser": true
       }
-    ]
+    ],
+    "revision": {
+      "status": "prepared",
+      "date": "2026-12-15",
+      "summary": "Both updated playoff diagrams are placed after the front-page lead. The Week 15 standings section is removed from the issue; the historical board data is retained."
+    }
   }
 }
