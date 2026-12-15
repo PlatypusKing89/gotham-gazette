@@ -1,18 +1,211 @@
 {
-  "issue": {"season":2026,"week":14,"upcoming_week":15,"date":"2026-12-15","title":"We gather here today to remember four fantasy football seasons.","route":"/issues/2026/week-14","theme":"Affectionate season eulogies and quarterfinals"},
-  "games":[
-    {"winner":"Dave B","loser":"George","winner_score":"219.28","loser_score":"187.84","winner_projection":"193.01","loser_projection":"166.38","margin":"31.44"},
-    {"winner":"Dan","loser":"Mike","winner_score":"248.09","loser_score":"153.74","winner_projection":"217.83","loser_projection":"209.57","margin":"94.35"},
-    {"winner":"Alex","loser":"Dave C","winner_score":"279.66","loser_score":"133.87","winner_projection":"205.53","loser_projection":"132.21","margin":"145.79"},
-    {"winner":"Bobby","loser":"Catyn","winner_score":"231.78","loser_score":"122.95","winner_projection":"188.00","loser_projection":"130.37","margin":"108.83"}
+  "issue": {
+    "season": 2026,
+    "week": 14,
+    "upcoming_week": 15,
+    "date": "2026-12-15",
+    "title": "We gather here today to remember four fantasy football seasons.",
+    "route": "/issues/2026/week-14",
+    "theme": "Affectionate season eulogies and quarterfinals"
+  },
+  "games": [
+    {
+      "winner": "Dave B",
+      "loser": "George",
+      "winner_score": "219.28",
+      "loser_score": "187.84",
+      "winner_projection": "193.01",
+      "loser_projection": "166.38",
+      "margin": "31.44"
+    },
+    {
+      "winner": "Dan",
+      "loser": "Mike",
+      "winner_score": "248.09",
+      "loser_score": "153.74",
+      "winner_projection": "217.83",
+      "loser_projection": "209.57",
+      "margin": "94.35"
+    },
+    {
+      "winner": "Alex",
+      "loser": "Dave C",
+      "winner_score": "279.66",
+      "loser_score": "133.87",
+      "winner_projection": "205.53",
+      "loser_projection": "132.21",
+      "margin": "145.79"
+    },
+    {
+      "winner": "Bobby",
+      "loser": "Catyn",
+      "winner_score": "231.78",
+      "loser_score": "122.95",
+      "winner_projection": "188.00",
+      "loser_projection": "130.37",
+      "margin": "108.83"
+    }
   ],
-  "byes":["Pat","Farrar","Ben","Henny"],
-  "board":{"type":"official regular-season seeds with playoff status, not editorial power","order":["Pat","Farrar","Dan","George","Dave B","Mike","Ben","Henny","Bobby","Alex","Dave C","Catyn"]},
-  "chaos":{"index":7.0,"components":[5,9,8,8],"version":1,"sample":"four active games; excludes bye teams"},
-  "predictions":{"week_15":["Pat over Dave B","Dan over Farrar","Alex over Ben","Henny over Bobby","Mike over George","Dave C over Catyn"],"conditional_finals":["Pat over Dan","Henny over Alex"],"source":"/issues/2026/week-14#previews"},
-  "next_games":[["Pat","Dave B","222.41","213.56"],["Farrar","Dan","198.50","212.10"],["Ben","Alex","181.96","195.44"],["Henny","Bobby","172.60","174.45"],["George","Mike","169.29","184.76"],["Dave C","Catyn","163.19","140.35"]],
-  "callbacks":["George's Week 7–9 improbable wins and Henny buttons; Week 6 Stroud pickup","Mike's quarterback carousel and late playoff push","Dave C's close losses and points against","Catyn's Week 4 high score and Week 7 one-point win","Week 13 pick record 2–2 and McPherson roster advice"],
-  "assets":[{"path":"/week-14-farewells.webp","dimensions":[1536,1024]},{"path":"/week-14-kicker-cartoon.webp","dimensions":[1536,1024]}],
-  "sources":["Pat-supplied Yahoo Week 14 final matchups, playoff brackets, Week 15 projections, transaction and player lists (December 15)","Published Gazette archive Weeks 1–13","NFL Colts–Eagles official gamebook, Saints and Bills Week 14 recaps"],
-  "publication":{"status":"prepared; awaiting deployment verification"}
+  "byes": [
+    "Pat",
+    "Farrar",
+    "Ben",
+    "Henny"
+  ],
+  "board": {
+    "type": "official regular-season seeds with playoff status, not editorial power",
+    "order": [
+      "Pat",
+      "Farrar",
+      "Dan",
+      "George",
+      "Dave B",
+      "Mike",
+      "Ben",
+      "Henny",
+      "Bobby",
+      "Alex",
+      "Dave C",
+      "Catyn"
+    ]
+  },
+  "chaos": {
+    "index": 7,
+    "components": [
+      5,
+      9,
+      8,
+      8
+    ],
+    "version": 1,
+    "sample": "four active games; excludes bye teams"
+  },
+  "predictions": {
+    "week_15": [
+      "Pat over Dave B",
+      "Dan over Farrar",
+      "Alex over Ben",
+      "Henny over Bobby",
+      "Mike over George",
+      "Dave C over Catyn"
+    ],
+    "conditional_finals": [
+      "Pat over Dan",
+      "Henny over Alex"
+    ],
+    "source": "/issues/2026/week-14#previews"
+  },
+  "next_games": [
+    [
+      "Pat",
+      "Dave B",
+      "222.41",
+      "213.56"
+    ],
+    [
+      "Farrar",
+      "Dan",
+      "198.50",
+      "212.10"
+    ],
+    [
+      "Ben",
+      "Alex",
+      "181.96",
+      "195.44"
+    ],
+    [
+      "Henny",
+      "Bobby",
+      "172.60",
+      "174.45"
+    ],
+    [
+      "George",
+      "Mike",
+      "169.29",
+      "184.76"
+    ],
+    [
+      "Dave C",
+      "Catyn",
+      "163.19",
+      "140.35"
+    ]
+  ],
+  "callbacks": [
+    "George's Week 7–9 improbable wins and Henny buttons; Week 6 Stroud pickup",
+    "Mike's quarterback carousel and late playoff push",
+    "Dave C's close losses and points against",
+    "Catyn's Week 4 high score and Week 7 one-point win",
+    "Week 13 pick record 2–2 and McPherson roster advice"
+  ],
+  "assets": [
+    {
+      "path": "/week-14-farewells.webp",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "/week-14-kicker-cartoon.webp",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sources": [
+    "Pat-supplied Yahoo Week 14 final matchups, playoff brackets, Week 15 projections, transaction and player lists (December 15)",
+    "Published Gazette archive Weeks 1–13",
+    "NFL Colts–Eagles official gamebook, Saints and Bills Week 14 recaps"
+  ],
+  "publication": {
+    "status": "published and live verified",
+    "content_commit": "8a4a6556dd374a37e9c01d9a9fdbe875b1e1adf1",
+    "deployment_id": "dpl_WmZaSBBXTnDfheygTiwkb6gXyZCX",
+    "deployment_state": "READY",
+    "target": "production",
+    "branch": "main",
+    "canonical_alias": "www.gothamgazette.fans",
+    "build": "passed locally and on Vercel",
+    "responsive_visual_check": "Desktop at 1363 CSS pixels verified in live Chrome; 390px mobile browser check not performed; responsive CSS retained and tested structurally.",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/issues/2026/week-14",
+        "status": 200
+      },
+      {
+        "path": "/archive",
+        "status": 200,
+        "new_archive_entries": 1,
+        "week13_preserved": true
+      },
+      {
+        "path": "/week-14-farewells.webp",
+        "status": 200,
+        "type": "image/webp",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "decoded_in_live_browser": true
+      },
+      {
+        "path": "/week-14-kicker-cartoon.webp",
+        "status": 200,
+        "type": "image/webp",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "decoded_in_live_browser": true
+      }
+    ]
+  }
 }
