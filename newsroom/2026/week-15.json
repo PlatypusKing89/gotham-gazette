@@ -1,0 +1,458 @@
+{
+  "issue": {
+    "season": 2026,
+    "week": 15,
+    "upcoming_week": 16,
+    "date": "2026-12-22",
+    "title": "They played everybody but each other.",
+    "route": "/issues/2026/week-15",
+    "theme": "First meeting of the season, final bracket and Chili Bowl"
+  },
+  "games": [
+    {
+      "winner": "Dave B",
+      "loser": "Pat",
+      "winner_score": "219.88",
+      "loser_score": "174.42",
+      "winner_projection": "225.47",
+      "loser_projection": "221.14",
+      "margin": "45.46"
+    },
+    {
+      "winner": "Dan",
+      "loser": "Farrar",
+      "winner_score": "220.38",
+      "loser_score": "186.96",
+      "winner_projection": "225.09",
+      "loser_projection": "213.59",
+      "margin": "33.42"
+    },
+    {
+      "winner": "Mike",
+      "loser": "George",
+      "winner_score": "218.58",
+      "loser_score": "191.01",
+      "winner_projection": "174.07",
+      "loser_projection": "207.90",
+      "margin": "27.57"
+    },
+    {
+      "winner": "Dave C",
+      "loser": "Catyn",
+      "winner_score": "204.17",
+      "loser_score": "108.58",
+      "winner_projection": "186.73",
+      "loser_projection": "170.13",
+      "margin": "95.59"
+    },
+    {
+      "winner": "Henny",
+      "loser": "Bobby",
+      "winner_score": "184.33",
+      "loser_score": "145.65",
+      "winner_projection": "210.95",
+      "loser_projection": "190.92",
+      "margin": "38.68"
+    },
+    {
+      "winner": "Alex",
+      "loser": "Ben",
+      "winner_score": "212.92",
+      "loser_score": "203.17",
+      "winner_projection": "213.27",
+      "loser_projection": "189.14",
+      "margin": "9.75"
+    }
+  ],
+  "byes": [],
+  "board": {
+    "type": "Regular season seeds",
+    "order": [
+      "Pat",
+      "Farrar",
+      "Dan",
+      "George",
+      "Dave B",
+      "Mike",
+      "Ben",
+      "Henny",
+      "Bobby",
+      "Alex",
+      "Dave C",
+      "Catyn"
+    ]
+  },
+  "finish": [
+    [
+      "1–2",
+      [
+        "Dan",
+        "Dave B"
+      ],
+      "Championship",
+      "$200 / $75"
+    ],
+    [
+      "3–4",
+      [
+        "Pat",
+        "Farrar"
+      ],
+      "Third place",
+      "$25 to winner"
+    ],
+    [
+      "5",
+      [
+        "Mike"
+      ],
+      "Final",
+      "Won by 27.57"
+    ],
+    [
+      "6",
+      [
+        "George"
+      ],
+      "Final",
+      "Lost to Mike"
+    ],
+    [
+      "7–8",
+      [
+        "Henny",
+        "Alex"
+      ],
+      "Chili Bowl",
+      "$25 Chili’s card"
+    ],
+    [
+      "9–10",
+      [
+        "Ben",
+        "Bobby"
+      ],
+      "Ninth place",
+      "Dec. 24–28"
+    ],
+    [
+      "11",
+      [
+        "Dave C"
+      ],
+      "Final",
+      "Won by 95.59"
+    ],
+    [
+      "12",
+      [
+        "Catyn"
+      ],
+      "Final",
+      "Lost to Dave C"
+    ]
+  ],
+  "next_games": [
+    [
+      "Dave B",
+      "Dan",
+      "199.55",
+      "201.89"
+    ],
+    [
+      "Pat",
+      "Farrar",
+      "200.33",
+      "197.77"
+    ],
+    [
+      "Bobby",
+      "Ben",
+      "179.58",
+      "179.00"
+    ],
+    [
+      "Alex",
+      "Henny",
+      "208.54",
+      "184.23"
+    ]
+  ],
+  "predictions": {
+    "week_16": [
+      "Dan over Dave B",
+      "Farrar over Pat",
+      "Henny over Alex",
+      "Ben over Bobby"
+    ],
+    "source": "/issues/2026/week-15"
+  },
+  "chaos": {
+    "index": "8.4",
+    "components": [
+      8,
+      10,
+      8,
+      8
+    ],
+    "version": 1,
+    "sample": "six Week 15 games"
+  },
+  "callbacks": [
+    "No 2026 head-to-head until Week 16. The 11–4 comparison uses different opponents.",
+    "Pat, Farrar, Ben and Bobby are eulogized in Week 15.",
+    "Mike, George, Dave C and Catyn were eulogized in Week 14.",
+    "Alex vs. Henny for the Chili Bowl and a $25 Chili’s card."
+  ],
+  "finalists": {
+    "Dan": [
+      {
+        "opponent": "Pat",
+        "score": "284.63",
+        "against": "211.46",
+        "result": "W",
+        "week": 1
+      },
+      {
+        "opponent": "Catyn",
+        "score": "194.42",
+        "against": "175.57",
+        "result": "W",
+        "week": 2
+      },
+      {
+        "opponent": "Alex",
+        "score": "184.49",
+        "against": "193.60",
+        "result": "L",
+        "week": 3
+      },
+      {
+        "opponent": "Ben",
+        "score": "170.39",
+        "against": "149.59",
+        "result": "W",
+        "week": 4
+      },
+      {
+        "opponent": "Mike",
+        "score": "207.55",
+        "against": "203.33",
+        "result": "W",
+        "week": 5
+      },
+      {
+        "opponent": "Dave C",
+        "score": "249.32",
+        "against": "202.41",
+        "result": "W",
+        "week": 6
+      },
+      {
+        "opponent": "George",
+        "score": "163.34",
+        "against": "167.90",
+        "result": "L",
+        "week": 7
+      },
+      {
+        "opponent": "Pat",
+        "score": "221.75",
+        "against": "226.88",
+        "result": "L",
+        "week": 8
+      },
+      {
+        "opponent": "Bobby",
+        "score": "223.24",
+        "against": "133.90",
+        "result": "W",
+        "week": 9
+      },
+      {
+        "opponent": "Henny",
+        "score": "226.20",
+        "against": "211.36",
+        "result": "W",
+        "week": 10
+      },
+      {
+        "opponent": "Catyn",
+        "score": "194.68",
+        "against": "140.86",
+        "result": "W",
+        "week": 11
+      },
+      {
+        "opponent": "Alex",
+        "score": "237.34",
+        "against": "200.06",
+        "result": "W",
+        "week": 12
+      },
+      {
+        "opponent": "Dave C",
+        "score": "182.39",
+        "against": "145.93",
+        "result": "W",
+        "week": 13
+      },
+      {
+        "opponent": "Mike",
+        "score": "248.09",
+        "against": "153.74",
+        "result": "W",
+        "week": 14
+      },
+      {
+        "opponent": "Farrar",
+        "score": "220.38",
+        "against": "186.96",
+        "result": "W",
+        "week": 15
+      }
+    ],
+    "Dave B": [
+      {
+        "opponent": "Ben",
+        "score": "171.52",
+        "against": "233.74",
+        "result": "L",
+        "week": 1
+      },
+      {
+        "opponent": "Mike",
+        "score": "119.32",
+        "against": "124.36",
+        "result": "L",
+        "week": 2
+      },
+      {
+        "opponent": "Bobby",
+        "score": "183.04",
+        "against": "178.78",
+        "result": "W",
+        "week": 3
+      },
+      {
+        "opponent": "Pat",
+        "score": "155.10",
+        "against": "220.13",
+        "result": "L",
+        "week": 4
+      },
+      {
+        "opponent": "Catyn",
+        "score": "227.04",
+        "against": "140.02",
+        "result": "W",
+        "week": 5
+      },
+      {
+        "opponent": "Henny",
+        "score": "242.45",
+        "against": "106.69",
+        "result": "W",
+        "week": 6
+      },
+      {
+        "opponent": "Farrar",
+        "score": "168.17",
+        "against": "221.33",
+        "result": "L",
+        "week": 7
+      },
+      {
+        "opponent": "Ben",
+        "score": "188.73",
+        "against": "188.12",
+        "result": "W",
+        "week": 8
+      },
+      {
+        "opponent": "Dave C",
+        "score": "197.82",
+        "against": "103.22",
+        "result": "W",
+        "week": 9
+      },
+      {
+        "opponent": "Alex",
+        "score": "189.11",
+        "against": "160.55",
+        "result": "W",
+        "week": 10
+      },
+      {
+        "opponent": "Mike",
+        "score": "220.54",
+        "against": "142.90",
+        "result": "W",
+        "week": 11
+      },
+      {
+        "opponent": "Bobby",
+        "score": "275.07",
+        "against": "217.08",
+        "result": "W",
+        "week": 12
+      },
+      {
+        "opponent": "Henny",
+        "score": "164.16",
+        "against": "246.91",
+        "result": "L",
+        "week": 13
+      },
+      {
+        "opponent": "George",
+        "score": "219.28",
+        "against": "187.84",
+        "result": "W",
+        "week": 14
+      },
+      {
+        "opponent": "Pat",
+        "score": "219.88",
+        "against": "174.42",
+        "result": "W",
+        "week": 15
+      }
+    ]
+  },
+  "assets": [
+    "/week-15-championship-bracket.svg",
+    "/week-15-chili-bowl.webp",
+    "/week-15-consolation-bracket.svg",
+    "/week-15-first-meeting.mp4",
+    "/week-15-first-meeting.vtt",
+    "/week-15-first-meeting.webp"
+  ],
+  "sources": [
+    "Yahoo Week 15 games, brackets, Week 16 team projections, December 15–20 transactions.",
+    "Draft issue and 14 issues of the Gazette.",
+    "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+    "https://www.therams.com/news/blake-corum-paces-rams-offense-against-cowboys-with-fourth-game-of-100-or-more-rushing-yards-in-last-five-games",
+    "https://www.patriots.com/news/week-15-inactives-patriots-at-chiefs",
+    "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+    "https://www.buccaneers.com/news/sean-tucker-finds-end-zone-again-data-crunch",
+    "https://www.buccaneers.com/news/todd-bowles-gives-statement-bucky-irving",
+    "https://www.newyorkjets.com/team/players-roster/garrett-wilson/logs/",
+    "https://www.colts.com/team/players-roster/anthony-richardson/logs/",
+    "https://www.tennesseetitans.com/team/players-roster/cam-ward/logs/",
+    "https://www.azcardinals.com/news/jeremiyah-love-remains-on-ir-for-cardinals-ahead-of-jets-game",
+    "https://www.buffalobills.com/team/players-roster/khalil-shakir/logs/",
+    "https://www.reuters.com/sports/bucs-todd-bowles-bucky-irving-hes-doing-better--flm-2026-12-21/",
+    "https://www.detroitlions.com/team/players-roster/jameson-williams/logs/",
+    "https://www.giants.com/team/players-roster/cam-skattebo/logs/2026/reg/",
+    "https://www.therams.com/team/players-roster/konata-mumpfield/logs/2026/reg/",
+    "https://www.panthers.com/team/players-roster/tommy-tremble/logs/",
+    "https://www.patriots.com/news/inactives-analysis-patriots-qb-tommy-devito-officially-active-for-monday-night-football-vs-the-chiefs",
+    "https://www.nfl.com/stats/team-stats/defense/rushing/2026/reg/all",
+    "https://www.nfl.com/stats/team-stats/defense/passing/2026/reg/all"
+  ],
+  "publication": {
+    "status": "approved",
+    "film": "narration included"
+  }
+}

@@ -1,22 +1,22 @@
-import { week14Css, week14Html } from "./content/week14";
+import { week15Css, week15Html } from "./content/week15";
 
 export const metadata = {
-  "title": "Week 14 | Gotham Gazette: We gather here today to remember four fantasy football seasons.",
-  "description": "The Gotham Gazette’s Week 14 playoff edition: four affectionate season eulogies, quarterfinal results, the Chaos Index, waiver wire and six Week 15 previews.",
+  "title": "Week 15 | Gotham Gazette · They played everybody but each other.",
+  "description": "Dan and defending champion Dave B finally meet. Watch First Meeting, scout both rosters, follow the brackets and see who’s playing for a Chili’s gift card.",
   "alternates": {
     "canonical": "https://www.gothamgazette.fans/"
   },
   "openGraph": {
-    "title": "We gather here today to remember four fantasy football seasons.",
-    "description": "The Gotham Gazette’s Week 14 playoff edition: four affectionate season eulogies, quarterfinal results, the Chaos Index, waiver wire and six Week 15 previews.",
-    "url": "https://www.gothamgazette.fans/",
+    "title": "They played everybody but each other.",
+    "description": "Dan and defending champion Dave B finally meet. Watch First Meeting, scout both rosters, follow the brackets and see who’s playing for a Chili’s gift card.",
     "type": "article",
+    "url": "https://www.gothamgazette.fans/",
     "images": [
       {
-        "url": "https://www.gothamgazette.fans/week-14-farewells.webp",
-        "width": 1536,
-        "height": 1024,
-        "alt": "Four fantasy football mascots at an affectionate season-ending retirement party."
+        "url": "https://www.gothamgazette.fans/week-15-first-meeting.webp",
+        "width": 1659,
+        "height": 948,
+        "alt": "Helmets bearing the third and fifth seeds face off at midfield."
       }
     ]
   }
@@ -24,7 +24,7 @@ export const metadata = {
 
 export default function Page() {
   return (<>
-    <style dangerouslySetInnerHTML={{ __html: week14Css }} />
-    <div dangerouslySetInnerHTML={{ __html: week14Html }} />
+    <style dangerouslySetInnerHTML={{ __html: week15Css }} />
+    <div dangerouslySetInnerHTML={{ __html: week15Html }} />
   </>);
 }
