@@ -1,0 +1,252 @@
+{
+  "issue": {
+    "date": "2026-12-29",
+    "season": 2026,
+    "week": 16,
+    "upcoming_week": null,
+    "route": "/issues/2026/week-16",
+    "title": "Two titles. One receiver.",
+    "url": "https://www.gothamgazette.fans/issues/2026/week-16"
+  },
+  "board": {
+    "type": "Yahoo final places after playoffs",
+    "order": [
+      "Dave B",
+      "Dan",
+      "Pat",
+      "Farrar",
+      "Mike",
+      "George",
+      "Alex",
+      "Henny",
+      "Ben",
+      "Bobby",
+      "Dave C",
+      "Catyn"
+    ],
+    "comparison": "Draft special roster grades, not predicted final finishes",
+    "draft_order": [
+      "Dan",
+      "Pat",
+      "Farrar",
+      "Alex",
+      "George",
+      "Bobby",
+      "Dave C",
+      "Ben",
+      "Henny",
+      "Dave B",
+      "Mike",
+      "Catyn"
+    ],
+    "shift": {
+      "Dave B": 9,
+      "Dan": -1,
+      "Pat": -1,
+      "Farrar": -1,
+      "Mike": 6,
+      "George": -1,
+      "Alex": -3,
+      "Henny": 1,
+      "Ben": -1,
+      "Bobby": -4,
+      "Dave C": -4,
+      "Catyn": 0
+    },
+    "baseline": "Issue 0, September 9 roster rankings"
+  },
+  "games": [
+    {
+      "winner": "Dave B",
+      "loser": "Dan",
+      "winner_score": "221.43",
+      "loser_score": "214.14",
+      "margin": "7.29"
+    },
+    {
+      "winner": "Pat",
+      "loser": "Farrar",
+      "winner_score": "220.54",
+      "loser_score": "174.67",
+      "margin": "45.87"
+    },
+    {
+      "winner": "Alex",
+      "loser": "Henny",
+      "winner_score": "166.40",
+      "loser_score": "157.94",
+      "margin": "8.46"
+    },
+    {
+      "winner": "Ben",
+      "loser": "Bobby",
+      "winner_score": "187.24",
+      "loser_score": "156.51",
+      "margin": "30.73"
+    }
+  ],
+  "week_15_placements": {
+    "5": "Mike",
+    "6": "George",
+    "11": "Dave C",
+    "12": "Catyn"
+  },
+  "official_champion": "Dave B",
+  "chaos": {
+    "index": 9.2,
+    "version": 1,
+    "components": [
+      10,
+      9,
+      8,
+      9
+    ],
+    "sample": "four active Week 16 games"
+  },
+  "awards": {
+    "source": "Yahoo 2026 record book only, each tied team gets a full star, idle rows included and labeled",
+    "rows": 58,
+    "star_count": 76,
+    "bonus_winner": "Catyn",
+    "totals": {
+      "Pat": 8,
+      "Dan": 6,
+      "Dave B": 7,
+      "Alex": 3,
+      "Catyn": 19,
+      "George": 7,
+      "Dave C": 4,
+      "Ben": 4,
+      "Bobby": 6,
+      "Farrar": 5,
+      "Mike": 3,
+      "Henny": 4
+    },
+    "without_idle": {
+      "Pat": 8,
+      "Dan": 6,
+      "Dave B": 7,
+      "Alex": 3,
+      "Catyn": 18,
+      "George": 6,
+      "Dave C": 2,
+      "Ben": 3,
+      "Bobby": 6,
+      "Farrar": 5,
+      "Mike": 1,
+      "Henny": 4
+    },
+    "rounds": [
+      [
+        1,
+        2,
+        3,
+        7,
+        8,
+        17,
+        18,
+        21,
+        22,
+        25,
+        26,
+        29,
+        30,
+        33,
+        34,
+        37,
+        38,
+        41,
+        42,
+        45,
+        46,
+        49,
+        50,
+        53,
+        54,
+        57,
+        58
+      ],
+      [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      [
+        19,
+        20,
+        23,
+        24,
+        27,
+        28,
+        31,
+        32,
+        35,
+        36,
+        39,
+        40,
+        43,
+        44,
+        47,
+        48,
+        51,
+        52,
+        55,
+        56
+      ]
+    ]
+  },
+  "week15_picks": {
+    "week_16": [
+      "Dan over Dave B",
+      "Farrar over Pat",
+      "Henny over Alex",
+      "Ben over Bobby"
+    ],
+    "source": "/issues/2026/week-15"
+  },
+  "week15_correct": [
+    "Ben"
+  ],
+  "callbacks": [
+    "Week 15 desk picks McLaughlin and Shakir",
+    "Week 7 Catyn won with an empty tight end slot",
+    "Issue 0 flagged Dave B’s receiving corps",
+    "Two trophies in one household"
+  ],
+  "assets": [
+    "/week-16-two-titles.webp",
+    "/week-16-christmas.webp"
+  ],
+  "sources": [
+    "Yahoo Week 16 final places, lineups, transactions and record book, December 29, 2026",
+    "Issue 0, Weeks 4, 7, 13, 14 and 15",
+    "https://gotham-exit-interview.pgotham.chatgpt.site",
+    "https://www.patriots.com/news/game-observations-seven-takeaways-from-the-patriots-loss-to-the-jets-in-week-16",
+    "https://www.panthers.com/news/inside-the-numbers-panthers-vs-steelers-in-week-16",
+    "https://www.buccaneers.com/news/bucs-win-atlanta-falcons-week-16-2026-score-26-9",
+    "https://www.buccaneers.com/game-day/2026/reg-week16/buccaneers-at-falcons/scoring-summary",
+    "https://www.patriots.com/game-day/2026/reg-week16/patriots-at-jets/scoring-summary"
+  ],
+  "publication": {
+    "status": "approved",
+    "source_commit": "363785b89fdf1c86eb3002a7375fe1575b4f61a1"
+  },
+  "predictions": {
+    "next_week": null,
+    "reason": "Season finale"
+  },
+  "asset_dimensions": [
+    1536,
+    1024
+  ],
+  "corrections": [],
+  "feedback": "The Gotham Exit Interview, anonymous league survey linked above the masthead and in Pat’s note."
+}
