@@ -236,8 +236,21 @@
     "https://www.patriots.com/game-day/2026/reg-week16/patriots-at-jets/scoring-summary"
   ],
   "publication": {
-    "status": "approved",
-    "source_commit": "363785b89fdf1c86eb3002a7375fe1575b4f61a1"
+    "status": "published",
+    "source_commit": "363785b89fdf1c86eb3002a7375fe1575b4f61a1",
+    "content_commit": "8d41b18eed6ad4811f70f87c9d39d7ebeff4d2b8",
+    "production_deployment": "dpl_BRV2PMaxvSda9TM1QdioVjgLJSrM",
+    "target": "production",
+    "state": "READY",
+    "verified_on": "2026-12-29",
+    "verified_on_site": [
+      "Matching front page and permanent issue",
+      "Both survey links in the issue",
+      "Survey invitation above the masthead",
+      "All 18 archive links retained and unique",
+      "Both WebP illustrations match original assets",
+      "All 58 award entries present"
+    ]
   },
   "predictions": {
     "next_week": null,
