@@ -1,5 +1,7 @@
 'use client';
 import {useEffect} from 'react';
+import { useIssueReader } from './useIssueReader';
+
 function enhanceFinale(){
   const book=document.getElementById('book');
   if(!book||book.classList.contains('readybook'))return;
@@ -19,4 +21,8 @@ function enhanceFinale(){
   return ()=>{ctl.remove();book.classList.remove('readybook');groups.forEach(g=>g.removeEventListener('toggle',setLabel));select.removeEventListener('change',selectManager);ctl.removeEventListener('click',toggleAll)};
 }
 
-export default function Week16Book(){useEffect(enhanceFinale,[]);return null;}
+export default function Week16Book() {
+  useIssueReader();
+  useEffect(enhanceFinale, []);
+  return null;
+}
