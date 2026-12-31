@@ -7,22 +7,55 @@ export const metadata = {
 };
 
 const css = `
-:root{--paper:#f5f0e5;--ink:#171717;--muted:#6b675f;--line:#c9c1b2;--accent:#8a1f2d;--panel:#ece4d6;--white:#fffdf8}
+ :root {
+  --paper:#f5f0e5; --ink:#171717; --muted:#625c52; --line:#c9c1b2; --accent:#811e2d;
+  --serif:Georgia,"Times New Roman",serif;
+}
 *{box-sizing:border-box}
-body{margin:0;background:#d8d3ca;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+body{margin:0;background:#d8d3ca;color:var(--ink);font:1rem/1.5 Arial,Helvetica,sans-serif}
 a{color:inherit}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 14px;z-index:10}.skip:focus{left:12px;top:12px}
-.page{width:min(1100px,100%);margin:0 auto;background:var(--paper);min-height:100vh;box-shadow:0 0 35px rgba(0,0,0,.14)}
-.top{display:flex;justify-content:space-between;gap:16px;padding:10px 28px;background:var(--ink);color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
-header{padding:26px 34px 0}.mast{font-family:Georgia,'Times New Roman',serif;font-weight:900;text-transform:uppercase;letter-spacing:-.055em;font-size:clamp(54px,8vw,94px);line-height:.88;text-align:center;border-bottom:6px double var(--ink);padding:8px 0 18px}.tag{text-align:center;font-family:Georgia,'Times New Roman',serif;font-style:italic;padding:10px 0;border-bottom:1px solid var(--ink)}
-nav{display:flex;justify-content:center;gap:18px;padding:11px 18px;border-bottom:1px solid var(--line);font-size:13px;font-weight:800}nav a{text-decoration:none}nav a:hover{color:var(--accent)}
-main{padding:38px 34px 56px}.eyebrow{color:var(--accent);font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.intro{border-bottom:5px solid var(--ink);padding-bottom:26px;margin-bottom:30px}.intro h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(42px,6vw,72px);line-height:.95;letter-spacing:-.035em;margin:7px 0 12px}.intro p{max-width:780px;font-family:Georgia,'Times New Roman',serif;font-size:20px;color:#3d3933;margin:0}.count{margin-top:18px;font-size:12px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.07em}
-.season{margin-top:34px}.season-head{display:flex;align-items:end;justify-content:space-between;gap:16px;border-bottom:4px solid var(--ink);margin-bottom:16px}.season-head h2{font-family:Georgia,'Times New Roman',serif;font-size:34px;margin:0 0 7px}.season-head span{font-size:12px;color:var(--muted);margin-bottom:9px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.issue{background:var(--white);border:1px solid var(--line);border-top:7px solid var(--accent);padding:20px;display:flex;flex-direction:column;min-height:250px}.meta{font-size:11px;color:var(--accent);font-weight:900;text-transform:uppercase;letter-spacing:.08em}.issue h3{font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:1.03;margin:8px 0}.issue p{font-size:14px;margin:0 0 18px;color:#403d38}.issue time{font-size:12px;color:var(--muted)}.read{margin-top:auto;display:inline-block;width:max-content;font-weight:900;text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:2px}.read:hover{color:var(--accent);border-color:var(--accent)}
-.empty{background:var(--panel);padding:20px;border-left:6px solid var(--accent);font-family:Georgia,'Times New Roman',serif;font-size:18px}
-footer{background:var(--ink);color:#f4efe4;padding:26px 34px;font-size:12px;display:flex;justify-content:space-between;gap:24px}.brand{font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:900}
-@media(max-width:700px){header,main{padding-left:16px;padding-right:16px}.top{padding:8px 14px;font-size:10px}.mast{font-size:52px}.grid{grid-template-columns:1fr}.season-head{align-items:start;flex-direction:column;gap:0}.season-head span{margin-top:-2px}footer{flex-direction:column;padding:24px 18px}}
+a:hover,summary:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:white;padding:10px 14px;z-index:10}
+.skip:focus{left:12px;top:12px}
+.page{width:min(68rem,100%);margin:auto;background:var(--paper);min-height:100vh;box-shadow:0 0 35px #0002;overflow-wrap:anywhere}
+.top,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--ink);color:var(--paper);padding-inline:clamp(1rem,4vw,3rem)}
+.top{font-size:.75rem;letter-spacing:.07em;text-transform:uppercase}
+.top a{display:flex;align-items:center;min-height:44px;flex:none;font-weight:700;text-underline-offset:4px}
+.top a:hover,.top a:focus-visible,footer a:hover,footer a:focus-visible{color:white;outline-color:white}
+header,main{margin-inline:clamp(1rem,4vw,3rem)}
+.mast{padding:.38em 0 .26em;text-align:center;font:900 clamp(1.95rem,9.2vw,5.5rem)/1 var(--serif);text-transform:uppercase;letter-spacing:-.055em;border-bottom:6px double}
+.intro{display:flex;flex-wrap:wrap;gap:.2rem 1.25rem;align-items:baseline;justify-content:space-between;margin:1.5rem 0}
+h1,h2,h3,p{margin:0}
+h1{font:900 clamp(2rem,5vw,3.25rem)/1.04 var(--serif);letter-spacing:-.04em}
+h1 span{font:italic .55em var(--serif);color:var(--accent);letter-spacing:0}
+.intro p{font:italic 1.125rem/1.4 var(--serif);color:var(--muted)}
+.season{margin-bottom:2.5rem}
+.season-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.5rem;border-bottom:3px solid;padding-bottom:.45rem}
+h2,.label{font:bold .875rem/1.4 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.season-head span,time{color:var(--muted);font-size:.875rem}
+.issue{display:grid;grid-template-columns:10rem minmax(0,1fr) 6rem;gap:0 1rem;align-items:center;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.label{display:block;color:var(--accent)}
+h3{font:700 clamp(1.25rem,2.4vw,1.625rem)/1.13 var(--serif);letter-spacing:-.02em}
+h3 a{display:flex;align-items:center;min-height:44px;padding-block:.25rem;text-decoration-thickness:1px;text-decoration-color:#a99f90;text-underline-offset:.16em}
+h3 a:hover{text-decoration-color:currentColor}
+details{display:contents}
+details::details-content{grid-column:2/-1}
+summary{cursor:pointer;color:var(--accent);font-size:.9375rem;font-weight:bold;min-height:44px;line-height:1.5;padding:.68rem 0;justify-self:end}
+details p{grid-column:2/-1;max-width:66ch;margin:.6rem 0 .35rem;color:#403d38}
+details p strong{display:block;font-size:.875rem;margin-bottom:.25rem}
+footer{padding-block:1.25rem;font-size:.875rem;flex-wrap:wrap}
+footer a{display:flex;align-items:center;min-height:44px}
+@media(max-width:46rem){
+  .intro{margin:1rem 0}
+  .issue{grid-template-columns:minmax(0,1fr) auto;gap:0 .6rem;padding:.45rem 0 1rem}
+  .meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .7rem}
+  .label,time{font-size:.8125rem}
+  summary{grid-area:1/2}
+  details::details-content{grid-column:1/-1}
+  h3,details p{grid-column:1/-1}
+  h3{grid-row:2}
+}
 `;
 
 export default function ArchivePage() {
@@ -34,21 +67,14 @@ export default function ArchivePage() {
       <style dangerouslySetInnerHTML={{ __html: css }} />
       <a className="skip" href="#archive-main">Skip to archive</a>
       <div className="page">
-        <div className="top"><span>Gotham City Fantasy Sports</span><span>Archive</span></div>
-        <header>
-          <div className="mast">Gotham Gazette</div>
-          <div className="tag">The Newspaper of Record for Gotham City Fantasy Sports</div>
-        </header>
-        <nav aria-label="Primary navigation">
-          <a href="/">Latest Issue</a>
-          <a href="/archive" aria-current="page">Archive</a>
+        <nav className="top" aria-label="Gazette">
+          <span>Gotham City Fantasy Sports</span><a href="/">Latest issue</a>
         </nav>
+        <header><div className="mast">Gotham Gazette</div></header>
         <main id="archive-main">
           <section className="intro" aria-labelledby="archive-title">
-            <div className="eyebrow">The Morgue</div>
-            <h1 id="archive-title">Every issue. Every bad prediction.</h1>
-            <p>The permanent record of Gotham City Fantasy Sports, preserved so nobody can quietly pretend they never said that.</p>
-            <div className="count">{total} published edition{total === 1 ? "" : "s"}</div>
+            <h1 id="archive-title">The Morgue <span> / Archive</span></h1>
+            <p>Every issue. Every bad prediction.</p>
           </section>
 
           {seasons.map((season) => (
@@ -57,14 +83,18 @@ export default function ArchivePage() {
                 <h2 id={`season-${season}`}>{season} Season</h2>
                 <span>{issuesBySeason[season].length} edition{issuesBySeason[season].length === 1 ? "" : "s"}</span>
               </div>
-              <div className="grid">
+              <div className="editions">
                 {issuesBySeason[season].map((issue) => (
                   <article className="issue" key={issue.href}>
-                    <div className="meta">{issue.volume} · {issue.issueLabel} · {issue.type}</div>
-                    <h3>{issue.title}</h3>
-                    <time dateTime={issue.date}>{issue.displayDate}</time>
-                    <p>{issue.description}</p>
-                    <a className="read" href={issue.href} aria-label={`Read ${issue.issueLabel}: ${issue.title}`}>Read issue →</a>
+                    <div className="meta">
+                      <span className="label">{issue.issueLabel}</span>
+                      <time dateTime={issue.date}>{issue.displayDate}</time>
+                    </div>
+                    <h3><a href={issue.href}>{issue.title}</a></h3>
+                    <details>
+                      <summary aria-label={`Preview ${issue.issueLabel}, ${season}`}>Preview</summary>
+                      <p><strong>{issue.volume} · {issue.type}</strong>{issue.description}</p>
+                    </details>
                   </article>
                 ))}
               </div>
@@ -74,7 +104,7 @@ export default function ArchivePage() {
           {total === 0 && <div className="empty">The archive is currently empty. This would be more concerning if the league were older.</div>}
         </main>
         <footer>
-          <div><div className="brand">Gotham Gazette</div><div>Chaos in outcomes. Clarity in the record.</div></div>
+          <a href="#archive-main">Back to archive</a>
           <div>Independent, noncommercial league publication<br/>Managers identified by first name or league nickname only</div>
         </footer>
       </div>
