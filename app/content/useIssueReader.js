@@ -24,6 +24,18 @@ export function useIssueReader() {
     refresh();
     index.append(all);
 
+    // A reader can return even when the current URL already ends in #sections.
+    // Keep the native fragment navigation, including modified link clicks.
+    const returns = document.querySelectorAll('a[href="#sections"]');
+    function showIndex(event) {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      stories.forEach(story => { story.open = false; });
+      refresh();
+      index.focus({ preventScroll: true });
+      index.scrollIntoView({ block: 'start' });
+    }
+    returns.forEach(link => link.addEventListener('click', showIndex));
+
     const buttons = stories.map(story => {
       const close = document.createElement('button');
       close.type = 'button';
@@ -72,6 +84,7 @@ export function useIssueReader() {
       window.removeEventListener('beforeprint', beforePrint);
       window.removeEventListener('afterprint', afterPrint);
       stories.forEach(story => story.removeEventListener('toggle', refresh));
+      returns.forEach(link => link.removeEventListener('click', showIndex));
       buttons.forEach(button => button.remove());
       all.remove();
     };

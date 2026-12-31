@@ -63,6 +63,12 @@ html { scroll-behavior: auto }
 .lead-columns .leadtext { padding-top: 0 }
 .draft-quote { padding: 16px; border-left: 4px solid var(--accent); background: var(--panel); font: italic 700 1.3rem/1.25 var(--display) }
 .draft-quote strong { display: block; margin-bottom: 6px; font: 700 1rem/1.2 var(--cond); text-transform: uppercase; color: var(--accent) }
+@media (min-width: 801px) and (max-height: 920px) {
+  .gg16 .masthead { font-size: min(8vw, 80px); padding-bottom: 7px }
+  .gg16 .opener { padding-block: 10px 14px }
+  .gg16 h1 { font-size: min(7.2vw, 74px); margin: 6px 0 12px }
+  .gg16 .cover-art { max-width: 444px }
+}
 @media (max-width: 800px) {
   .gg16 .opengrid { grid-template-columns: 37% 1fr; gap: 14px 16px }
   .gg16 .champ { grid-column: 1 / -1; grid-row: 1 }

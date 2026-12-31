@@ -1,3 +1,4 @@
+import ReadingHistory from "../content/ReadingHistory";
 import { issuesBySeason } from "../data/issues";
 
 export const metadata = {
@@ -64,6 +65,7 @@ export default function ArchivePage() {
 
   return (
     <>
+      <ReadingHistory />
       <style dangerouslySetInnerHTML={{ __html: css }} />
       <a className="skip" href="#archive-main">Skip to archive</a>
       <div className="page">

@@ -1,6 +1,7 @@
 'use client';
 import {useEffect} from 'react';
 import { useIssueReader } from './useIssueReader';
+import { useReadingHistory } from './ReadingHistory';
 
 function enhanceFinale(){
   const book=document.getElementById('book');
@@ -24,5 +25,6 @@ function enhanceFinale(){
 export default function Week16Book() {
   useIssueReader();
   useEffect(enhanceFinale, []);
+  useReadingHistory();
   return null;
 }
